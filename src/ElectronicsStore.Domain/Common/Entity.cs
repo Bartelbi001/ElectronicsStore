@@ -1,3 +1,5 @@
+namespace ElectronicsStore.Domain.Common;
+
 public abstract class Entity<TId> 
     where TId : notnull
 {

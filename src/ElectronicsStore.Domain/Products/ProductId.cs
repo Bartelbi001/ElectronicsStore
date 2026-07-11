@@ -1,3 +1,5 @@
+namespace ElectronicsStore.Domain.Products;
+
 public readonly record struct ProductId
 {
     public Guid Value { get; }
